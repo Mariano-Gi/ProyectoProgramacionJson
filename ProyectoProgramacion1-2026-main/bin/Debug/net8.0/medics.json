@@ -1,0 +1,99 @@
+{
+  "$id": "1",
+  "$values": [
+    {
+      "$id": "2",
+      "Speciality": "Cardiology",
+      "Specialties": {
+        "$id": "3",
+        "$values": [
+          {
+            "$id": "4",
+            "Id": 1,
+            "Name": "Cardiology",
+            "Description": "Heart and vascular medicine"
+          }
+        ]
+      },
+      "Office": {
+        "$id": "5",
+        "Number": 101,
+        "Floor": 1,
+        "IsAvailable": true
+      },
+      "AvailableSlots": {
+        "$id": "6",
+        "$values": [
+          "2026-06-20T09:00:00",
+          "2026-06-20T10:00:00"
+        ]
+      },
+      "Id": 1,
+      "PhoneNumber": "2236001001",
+      "Name": "Carlos Garc\u00EDa",
+      "Email": "cgarcia@hospital.com"
+    },
+    {
+      "$id": "7",
+      "Speciality": "Pediatrics",
+      "Specialties": {
+        "$id": "8",
+        "$values": [
+          {
+            "$id": "9",
+            "Id": 2,
+            "Name": "Pediatrics",
+            "Description": "Child health"
+          }
+        ]
+      },
+      "Office": {
+        "$id": "10",
+        "Number": 102,
+        "Floor": 1,
+        "IsAvailable": true
+      },
+      "AvailableSlots": {
+        "$id": "11",
+        "$values": [
+          "2026-06-21T11:00:00"
+        ]
+      },
+      "Id": 2,
+      "PhoneNumber": "2236001002",
+      "Name": "Laura Mart\u00EDnez",
+      "Email": "lmartinez@hospital.com"
+    },
+    {
+      "$id": "12",
+      "Speciality": "General Practice",
+      "Specialties": {
+        "$id": "13",
+        "$values": [
+          {
+            "$id": "14",
+            "Id": 3,
+            "Name": "General Practice",
+            "Description": "General medicine"
+          }
+        ]
+      },
+      "Office": {
+        "$id": "15",
+        "Number": 103,
+        "Floor": 1,
+        "IsAvailable": true
+      },
+      "AvailableSlots": {
+        "$id": "16",
+        "$values": [
+          "2026-06-22T14:00:00"
+        ]
+      },
+      "Id": 3,
+      "PhoneNumber": "2236001003",
+      "Name": "Roberto S\u00E1nchez",
+      "Email": "rsanchez@hospital.com"
+    }
+  ]
+}

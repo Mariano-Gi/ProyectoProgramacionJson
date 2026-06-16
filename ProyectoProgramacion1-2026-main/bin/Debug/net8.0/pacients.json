@@ -1,0 +1,23 @@
+{
+  "$id": "1",
+  "$values": [
+    {
+      "$id": "2",
+      "HealthInsurance": "OSDE",
+      "BirthDate": "1990-05-12T00:00:00",
+      "Id": 1,
+      "PhoneNumber": "2236002001",
+      "Name": "Ana Rodr\u00EDguez",
+      "Email": "ana@mail.com"
+    },
+    {
+      "$id": "3",
+      "HealthInsurance": "Swiss Medical",
+      "BirthDate": "1985-03-20T00:00:00",
+      "Id": 2,
+      "PhoneNumber": "2236002002",
+      "Name": "Juan P\u00E9rez",
+      "Email": "juan@mail.com"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+c:\Users\user\Desktop\ProyectoProgramacion1-2026-main\bin\Debug\net6.0\MedicalScheduling.deps.json
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\bin\Debug\net6.0\MedicalScheduling.dll
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\bin\Debug\net6.0\MedicalScheduling.pdb
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.AssemblyInfo.cs
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.dll
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\refint\MedicalScheduling.dll
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.pdb
+c:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\ref\MedicalScheduling.dll
+C:\Users\user\Desktop\ProyectoProgramacion1-2026-main\bin\Debug\net6.0\MedicalScheduling.exe
+c:\Users\user\Desktop\ProyectoProgramacion1-2026-main\bin\Debug\net6.0\MedicalScheduling.runtimeconfig.json
+c:\Users\user\Desktop\ProyectoProgramacion1-2026-main\obj\Debug\net6.0\MedicalScheduling.genruntimeconfig.cache
